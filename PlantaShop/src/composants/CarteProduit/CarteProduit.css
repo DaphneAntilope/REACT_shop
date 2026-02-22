@@ -1,0 +1,56 @@
+main {
+    width: 95%;
+    height: 720px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.part_gauche {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.part_gauche img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    background-color: transparent;
+}
+
+.part_droite {
+    width: 40%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.part_droite h2 {
+ font-size: 35pt;
+}
+
+.part_droite h3 {
+ font-size: 25pt;
+ color: green;
+}
+
+.part_droite p {
+ font-size: 10pt;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+.zone-bouton {
+    width: 75%;
+    height: 720px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}

@@ -1,0 +1,7 @@
+.app{
+  min-height: inherit;     /* récupère la hauteur de #root */
+  display: flex;
+  flex-direction: column;  /* header en haut, contenu en dessous */
+  align-items: center;
+  padding: 1%;
+}

@@ -1,0 +1,39 @@
+header {
+    width: 95%;
+    height: 60px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav {
+    width: 25%;
+    /* background-color: yellow; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+img {
+    width: 10%;
+}
+
+.user {
+    width: 20%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cart {
+  /* background-color: white; */
+  width: 20%;
+  height: 100%;
+}
+
